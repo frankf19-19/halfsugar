@@ -671,3 +671,33 @@ def apply(pages):
         p = by.get(sl)
         if p is not None and 'stable-boyfriend' not in p.get('related', []):
             p['related'] = ['stable-boyfriend'] + list(p.get('related', []))[:4]
+
+    # 2026-11-29 Search Console：sd甜心、sd 意思、sd交友 都落在 sd-meaning（41 次曝光、第 7.6 名、0 點擊）。補內容、標題直接對上這些問法
+    p = by['sd-meaning']
+    p['title'] = 'SD 是什麼意思？SD 甜心、SD 交友、S/D、SB 網路用語一次看懂｜微糖 1/3 Sugar'
+    p['desc'] = 'SD 是 Sugar Daddy 的縮寫，中文叫糖爹、甜心爹地。SD 甜心、SD 交友、S/D 是什麼意思？和 SB 有什麼關係？整理常見用語、真假 SD 的分辨方法與常見詐騙。'
+    _sec(p, 'SD 甜心是什麼意思', [
+        '「SD 甜心」是網路上把兩個身分連在一起的說法：SD 指 Sugar Daddy，甜心指 Sugar Baby。',
+        '有人用它指「想認識 SD 的甜心」，也有人用來泛指這一類的交友方式，也就是甜心交友（Sugar Dating）。'], at=1)
+    _sec(p, 'SD 交友是什麼', [
+        'SD 交友指的是 Sugar Daddy 和甜心之間的交友：成年人一開始就把相處期待說清楚，一方願意照顧，一方希望被照顧。',
+        '比較安全的做法是選有手機驗證、真人審核、不經手會員之間金錢的甜心交友平台，先在站內聊、再約公開場所見面。'], at=2)
+    _sec(p, 'S/D、SD、Sugar Daddy 一樣嗎', [
+        '一樣。S/D、SD 都是 Sugar Daddy 的縮寫，只是寫法不同；女性的版本是 SM（Sugar Mommy）。',
+        '在其他情境裡，SD 也可能指記憶卡（SD 卡）或統計的標準差，要看上下文判斷。'], at=3)
+    _sec(p, 'SD 詐騙常見手法', [
+        '自稱 SD，說要先匯一筆錢給你，卻要你先付手續費、保證金或解凍費。',
+        '要你提供帳戶、驗證碼，或下載不明 App、加入投資群組。',
+        '遇到任何一項就停止聯絡、保留紀錄，必要時撥 165。查證方法可以看[[怎麼查證 SD 是不是真的|/verify-sd/]]。'])
+    p['faq'] = [
+        ('SD 是什麼意思？', 'SD 是 Sugar Daddy 的縮寫，中文叫糖爹或甜心爹地，指事業有成、願意照顧另一半的成熟男性。'),
+        ('SD 甜心是什麼？', 'SD 指 Sugar Daddy，甜心指 Sugar Baby；SD 甜心通常指這種一方照顧、一方被照顧的甜心交友關係。'),
+        ('S/D 是什麼意思？', 'S/D 和 SD 一樣，都是 Sugar Daddy 的縮寫。'),
+        ('SD 交友安全嗎？', '選有手機驗證、真人審核、不經手金錢的平台，並且見面前不談錢、不付任何費用，就能避開大部分風險。'),
+    ] + [f for f in p.get('faq', []) if f[0] not in ('SD 是什麼意思？',)]
+
+    # 「sugar daddy詐騙」第 28 名：查證 SD 頁直接寫出這個問法
+    p = by['verify-sd']
+    p['title'] = '怎麼查證 SD 是不是真的？Sugar Daddy 詐騙的 7 個辨認方法｜微糖 1/3 Sugar'
+    p['desc'] = 'Sugar Daddy 詐騙怎麼分辨？整理甜心（SB）查證 SD 身分的 7 個方法：視訊、公開場所見面、談錢在前一律不是、不給帳戶驗證碼，以及一看就是假 SD 的警訊。'
+    p['faq'] = [('Sugar Daddy 詐騙最常見的手法是什麼？', '說要先匯錢給你，卻要你先付手續費、保證金或解凍費；或要你提供帳戶、驗證碼。只要要你先付錢，就是詐騙。')] + list(p['faq'])
