@@ -701,3 +701,14 @@ def apply(pages):
     p['title'] = '怎麼查證 SD 是不是真的？Sugar Daddy 詐騙的 7 個辨認方法｜微糖 1/3 Sugar'
     p['desc'] = 'Sugar Daddy 詐騙怎麼分辨？整理甜心（SB）查證 SD 身分的 7 個方法：視訊、公開場所見面、談錢在前一律不是、不給帳戶驗證碼，以及一看就是假 SD 的警訊。'
     p['faq'] = [('Sugar Daddy 詐騙最常見的手法是什麼？', '說要先匯錢給你，卻要你先付手續費、保證金或解凍費；或要你提供帳戶、驗證碼。只要要你先付錢，就是詐騙。')] + list(p['faq'])
+
+    # 2026-11-29 主力吸引甜心女生：甜心／SD 相關頁都用女生版的頁首提示與結尾按鈕
+    for sl in ('sd-meaning', 'sugar-baby-meaning', 'sugar-baby', 'sugar-baby-guide', 'for-sugar-baby', 'what-is-sugar-daddy',
+               'tangdie-meaning', 'baoyang', 'baoyang-site-risks', 'sugar-dating', 'how-to-start-sugar-dating', 'new-grad-dating'):
+        p = by.get(sl)
+        if p is not None:
+            p['women'] = True
+    for sl in ('sugar-baby', 'sugar-baby-guide', 'for-sugar-baby', 'verify-sd', 'twenties-dating', 'sugar-baby-meaning', 'want-to-be-cared'):
+        p = by.get(sl)
+        if p is not None and 'sugar-baby-safety' not in p.get('related', []):
+            p['related'] = ['sugar-baby-safety'] + list(p.get('related', []))[:4]

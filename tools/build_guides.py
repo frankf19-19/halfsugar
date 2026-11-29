@@ -543,6 +543,7 @@ h2{font-size:21px;margin:44px 0 12px}
 p{margin:0 0 14px;color:#333}
 .lead{font-size:17px;color:var(--ink)}
 .topcta{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 8px}
+.wtop{margin:22px 0 4px;padding:12px 16px;background:#F7EEF0;border-left:2px solid #B04A62;font-size:14px;line-height:1.8;color:#3A3A3A}.wtop a{color:#B04A62;font-weight:600;white-space:nowrap}
 .kicker a{color:inherit;text-decoration:none}
 .tw{overflow-x:auto;margin:20px 0}
 table{border-collapse:collapse;width:100%;min-width:620px;font-size:14px;line-height:1.6}
@@ -647,11 +648,11 @@ def page(p, hub_items=None, hub_ld=None):
 <h1>{e(p['h1'])}</h1>
 <p class="lead">{e(p['lead'])}</p>
 <p class="upd">微糖編輯部・{LASTMOD.get(p['slug'], TODAY)[:4]} 年 {int(LASTMOD.get(p['slug'], TODAY)[5:7])} 月更新</p>
-{p['top_cta_html'] if p.get('top_cta_html') else ('<p class="topcta"><a class="btn primary" href="/#/auth">3 分鐘免費加入</a><a class="btn" href="/quiz/match/">先玩測驗：你適合大叔還是小狼狗？</a></p>' if p.get('top_cta') else '')}
+{p['top_cta_html'] if p.get('top_cta_html') else ('<p class="topcta"><a class="btn primary" href="/#/auth">3 分鐘免費加入</a><a class="btn" href="/quiz/match/">先玩測驗：你適合大叔還是小狼狗？</a></p>' if p.get('top_cta') else ('<p class="wtop">女生加入免費・照片可模糊・可設定只讓你心動的人傳訊息　<a href="/#/auth">免費加入當甜心 ›</a></p>' if p.get('women') else ''))}
 {sections}
 {f'<ul class="hub">{hub_items}</ul>' if hub_items else ''}
 {f'<section class="faq"><h2>常見問題</h2>{faq}</section>' if faq else ''}
-{'<section class="cta"><p><a href="/">微糖甜心交友</a>每位會員真人審核，你決定誰可以傳訊息，照片可以模糊或私密。開站期間完全免費。</p><a class="btn primary" href="/#/auth">免費加入微糖</a><a class="btn" href="/for-women/">看看我們怎麼保護女生</a><p class="qz">先玩個測驗：<a href="/quiz/care/">你最需要哪一種被照顧？</a>・<a href="/quiz/animal/">你是貓系、狗系還是狐系戀人？</a></p></section>' if p.get('women') else '<section class="cta"><p>微糖是真人審核、重視隱私的<a href="/">台灣甜心交友平台</a>。開站期間全部免費。</p><a class="btn primary" href="/#/auth">免費加入微糖</a><a class="btn" href="/">看看微糖</a></section>'}
+{'<section class="cta"><p><a href="/">微糖甜心交友</a>每位會員真人審核，你決定誰可以傳訊息，照片可以模糊或私密。開站期間完全免費。</p><a class="btn primary" href="/#/auth">女生免費加入當甜心</a><a class="btn" href="/for-sugar-baby/">女生為什麼選微糖</a><p class="qz">先玩個測驗：<a href="/quiz/care/">你最需要哪一種被照顧？</a>・<a href="/quiz/animal/">你是貓系、狗系還是狐系戀人？</a></p></section>' if p.get('women') else '<section class="cta"><p>微糖是真人審核、重視隱私的<a href="/">台灣甜心交友平台</a>。開站期間全部免費。</p><a class="btn primary" href="/#/auth">免費加入微糖</a><a class="btn" href="/">看看微糖</a></section>'}
 {f'<p class="more">延伸閱讀：{others}</p>' if not hub_items else ''}
 </main>
 <footer><div class="in"><a href="/">微糖・台灣甜心交友</a><a href="/about/">關於微糖</a><a href="/sugar-dating/">甜心交友是什麼</a><a href="/guide/">甜心交友指南</a><a href="/#/safety">安全須知</a><a href="/#/guidelines">社群守則</a><a href="/#/privacy">隱私政策</a><a href="/#/terms">使用條款</a>
