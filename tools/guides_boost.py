@@ -140,7 +140,7 @@ def apply(pages):
     pages.append({
         'slug': 'sugar-dating-platforms',
         'related': ['choose-platform', 'about', 'avoid-scams', 'sugar-dating'],
-        'title': '台灣甜心交友平台比較 2026：驗證、隱私與費用怎麼看｜微糖 1/3 Sugar',
+        'title': '甜心平台怎麼選？台灣甜心交友平台比較 2026：驗證、隱私、費用｜微糖 1/3 Sugar',
         'desc': '台灣常見的甜心交友平台差在哪？依各平台官網公開說明，比較帳號驗證、真人與財力認證、照片隱私與費用，並整理挑選平台的 4 個重點（2026 年 11 月查證）。',
         'h1': '台灣甜心交友平台比較（2026）',
         'lead': '先說清楚：微糖 1/3 Sugar 是我們經營的平台。下面的「常見做法」，是我們在 2026 年 11 月查看台灣多個甜心交友平台官網公開說明後整理的共通情況，不針對任何一家，也不加評價；各平台規則可能調整，使用前請以各平台官網最新說明為準。',
@@ -712,3 +712,7 @@ def apply(pages):
         p = by.get(sl)
         if p is not None and 'sugar-baby-safety' not in p.get('related', []):
             p['related'] = ['sugar-baby-safety'] + list(p.get('related', []))[:4]
+
+    # 2026-11-30 「甜心平台」第 52 名：比較頁的問答直接寫出這個說法
+    p = by['sugar-dating-platforms']
+    p['faq'] = [('甜心平台推薦哪一個？', '選甜心平台先看三件事：有沒有手機驗證與真人審核、照片能不能模糊或設為私密、平台是否經手會員之間的金錢。微糖 1/3 Sugar 三項都做到，開站期間全部免費。')] + [f for f in p.get('faq', []) if f[0] != '甜心平台推薦哪一個？']
