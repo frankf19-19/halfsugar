@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <!--security:start-->
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-oZjQlKJaPcZXpTpd9gMSoELJiauzmYEGOhPSQPZa0r0=' 'sha256-8se4FYiL7nYAKR6AGDg1agCrCXDTn4No992CZ45+vMw=' 'sha256-MLGKYoELrp97M98RCRy4qYcpOBLUfh+GAfn/MDGqoVA=' 'sha256-MgkE8QMauuE27M1bpeJsBZoIoNNn4ZF3/Vdxc4VQf+0=' 'sha256-7o2XGGPyXj80QMtIRW9XaI8rX1OC+1tHLkhLSz20bY8=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://images.unsplash.com https://xuecvkwqgvicrttlezzy.supabase.co; media-src 'self' blob: https://xuecvkwqgvicrttlezzy.supabase.co; connect-src 'self' https://xuecvkwqgvicrttlezzy.supabase.co wss://xuecvkwqgvicrttlezzy.supabase.co https://*.googleusercontent.com https://profile.line-scdn.net https://obs.line-scdn.net; frame-src https://challenges.cloudflare.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-oZjQlKJaPcZXpTpd9gMSoELJiauzmYEGOhPSQPZa0r0=' 'sha256-8se4FYiL7nYAKR6AGDg1agCrCXDTn4No992CZ45+vMw=' 'sha256-MLGKYoELrp97M98RCRy4qYcpOBLUfh+GAfn/MDGqoVA=' 'sha256-cU9S8NUKnlI4L+1Dluwtm/OKAjeItVjkkiOAoSbPdDg=' 'sha256-7o2XGGPyXj80QMtIRW9XaI8rX1OC+1tHLkhLSz20bY8=' https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://images.unsplash.com https://xuecvkwqgvicrttlezzy.supabase.co; media-src 'self' blob: https://xuecvkwqgvicrttlezzy.supabase.co; connect-src 'self' https://xuecvkwqgvicrttlezzy.supabase.co wss://xuecvkwqgvicrttlezzy.supabase.co https://*.googleusercontent.com https://profile.line-scdn.net https://obs.line-scdn.net; frame-src https://challenges.cloudflare.com; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'self'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <style id="fb">html{display:none!important}</style>
 <script>if(self===top){var f=document.getElementById('fb');f.parentNode.removeChild(f)}else{top.location.replace(self.location.href)}</script>
@@ -1689,7 +1689,7 @@ html[data-theme=dark] .chat .hd{background:rgba(24,22,21,.86)} html[data-theme=d
 /* =====================================================================
    微糖 1/3 SUGAR  前端  build v1.24.0
    ===================================================================== */
-const BUILD = 'v2.6.5';
+const BUILD = 'v2.6.6';
 const CONFIG = {
   SUPABASE_URL:  'https://xuecvkwqgvicrttlezzy.supabase.co',   // ← 換成你的 Supabase Project URL
   SUPABASE_ANON: 'sb_publishable_SZmeg7D8NWh9-kmRe_3-dQ_Tb5ibWye',
@@ -2585,7 +2585,7 @@ const WEALTH_KINDS = { deposit:'存款證明或存摺內頁', income:'薪資單�
 const personBadge = (p, big) => p && p.person_verified_at ? `<span class="pbadge${big?' big':''}" title="已通過真人認證">✓ 真人認證</span>` : '';
 const wealthBadge = (p, big) => p && p.wealth_verified_at ? `<span class="wbadge${big?' big':''}" title="已通過財力認證">✓ 財力認證</span>` : '';
 const budgetText = b => b ? `生活方式 ${budgetLabel(b)}` : '';
-function profileFormHtml(p={}){
+function profileFormHtml(p={}, compact=false){
   const years = []; const y0 = new Date().getFullYear()-18; for(let y=y0;y>=y0-62;y--) years.push(y);
   return `
     <div class="fsec"><span>1</span>身分與期待</div>
@@ -2613,6 +2613,7 @@ function profileFormHtml(p={}){
       <div class="grow"><label>年齡 *</label><select name="birth_year" required><option value="">請選擇</option>${years.map(y=>`<option value="${y}" ${p.birth_year==y?'selected':''}>${age(y)} 歲</option>`).join('')}</select></div>
       <div class="grow"><label>所在地 *</label><select name="city" required><option value="">請選擇</option>${CITIES.map(c=>`<option ${p.city===c?'selected':''}>${c}</option>`).join('')}</select></div>
     </div>
+    ${compact?'<details class="extra obmore"><summary>更多資料（選填，上架後也能補）<small>身高・職業・身材・相處方式・興趣・自我介紹</small></summary>':''}
     <div class="row">
       <div class="grow"><label>身高（cm）</label><input name="height_cm" type="text" inputmode="numeric" pattern="[0-9]*" maxlength="3" value="${esc(p.height_cm||'')}"></div>
       <div class="grow"><label>職業</label><input name="occupation" maxlength="30" autocomplete="organization-title" value="${esc(p.occupation||'')}" placeholder="例如：外商主管、設計師"></div>
@@ -2649,7 +2650,7 @@ function profileFormHtml(p={}){
     <p class="tiny dim">挑最多 3 題回答，會顯示在你的檔案上。別人可以針對其中一題直接回覆你，第一句話就不難開口。修改後跟自介一樣需要審核。</p>
     <div id="prPick">${[0,1,2].map(i=>{ const it=(p.prompts||[])[i]||{}; return `<div class="prrow"><select name="pq${i}" aria-label="第 ${i+1} 題"><option value="">不選這一題</option>${PROMPTS.map((t,k)=>`<option value="${k}" ${it.q===k?'selected':''}>${t}</option>`).join('')}</select><input name="pa${i}" maxlength="80" value="${esc(it.a||'')}" placeholder="你的回答（80 字內）"></div>`; }).join('')}</div>
     <label>約會暗號</label><select name="date_type"><option value="">還沒測</option>${Object.entries(DTYPE).map(([k,v])=>`<option value="${k}" ${(p.date_type||quizType())===k?'selected':''}>${v.w}　${v.d}</option>`).join('')}</select>
-    <p class="tiny dim">還不知道自己是哪一型？<a href="/quiz/" target="_blank" rel="noopener">做 1 分鐘約會人格測驗</a>，測完回來就會自動帶入。</p>`;
+    <p class="tiny dim">還不知道自己是哪一型？<a href="/quiz/" target="_blank" rel="noopener">做 1 分鐘約會人格測驗</a>，測完回來就會自動帶入。</p>${compact?'</details>':''}`;
 }
 const quizType = () => { try{ const t = localStorage.getItem('yy_quiz'); return DTYPE[t] ? t : ''; }catch(_){ return ''; } };
 function bindTagPick(){ document.querySelectorAll('input[name=role]').forEach(r=>r.addEventListener('change',()=>{ $('#budgetBox')?.classList.toggle('hidden', r.value==='baby'); const eb=$('#ebBox'); if(eb) eb.style.display = r.value==='baby'?'':'none'; }));
@@ -2961,10 +2962,11 @@ async function viewOnboarding(){
     <div class="obsteps"><span class="done">1　手機驗證 ✓</span><span class="on">2　建立檔案</span></div>
     <h2 style="font-size:24px;color:var(--gold2)">建立你的檔案</h2>
     <p class="muted small mb">完成後送審，通過即上架。審核通常在 24 小時內完成。</p>
-    <div class="banner">只有標 * 的要填，大約 2 分鐘；自我介紹、更多照片都可以上架後再補。標著 <span class="lockwarn">⚠ 送出後不能改</span> 的欄位請特別確認。填到一半離開也沒關係，文字內容會自動保存在這台裝置上。</div>
+    <div class="banner">只有標 * 的要填，大約 1 分鐘；其他資料都收在「更多資料」裡，可以上架後再補。標著 <span class="lockwarn">⚠ 送出後不能改</span> 的欄位請特別確認。填到一半離開也沒關係，文字內容會自動保存在這台裝置上。</div>
     <form id="obForm" class="card">
-      ${profileFormHtml(me)}
-      <div class="fsec"><span>5</span>照片</div>
+      ${profileFormHtml(me, true)}
+      <div class="fsec"><span>3</span>頭像照片</div>
+      <p class="tiny dim" style="margin-top:-4px">不想被認識的人認出？選好照片後可以設成「模糊」，別人只看得到模糊版，你同意後對方才看得清楚。</p>
       <label>頭像照片 *</label>
       <div class="row"><label class="avatar lg avpick" id="avPrev" style="margin:0;cursor:pointer" aria-label="選擇頭像照片">＋<input type="file" accept="image/*" id="avFile" class="vh"></label><div class="grow small muted">請用清楚、正面、近期的照片。不接受明星照、網路圖片、過度裸露或含聯絡方式的圖片。<br><label class="btn sm ghost" style="margin:10px 0 0;color:var(--ink)">選擇頭像<input type="file" accept="image/*" class="vh avFile2"></label></div></div>
       <label>更多照片（選填，可一次選多張，最多 20 張）</label>
