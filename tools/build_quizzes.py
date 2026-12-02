@@ -108,7 +108,7 @@ def page(z):
 <meta http-equiv="Content-Security-Policy" content="{CSP}">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{e(z['seo_title'])}</title>
-<meta name="description" content="{e(z['desc'])}">
+<meta name="description" content="{e(z['desc'] + ('微糖 1/3 Sugar 是台灣真人審核的甜心交友平台，女生免費加入。' if len(z['desc']) < 100 else ''))}">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website">

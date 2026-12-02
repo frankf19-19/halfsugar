@@ -596,6 +596,9 @@ def page(p, hub_items=None, hub_ld=None):
                     + ''.join('<tr>' + ''.join(f'<th scope="row">{e(c)}</th>' if i == 0 else f'<td>{e(c)}</td>' for i, c in enumerate(r)) + '</tr>' for r in x['rows'])
                     + '</tbody></table></div>')
         return "<p>" + re.sub(r"\[\[(.+?)\|(/[^\]|]*)\]\]", r'<a href="\2">\1</a>', e(x)) + "</p>"
+    # Bing 建議：description 太短（它用英文標準算字數）。不到 100 字的補一句平台介紹
+    if len(p['desc']) < 100 and '1/3 Sugar 是台灣真人審核' not in p['desc']:
+        p = dict(p, desc=p['desc'].rstrip() + ('微糖 1/3 Sugar 是台灣真人審核的甜心交友平台，女生免費加入，照片可模糊或私密，僅限 18 歲以上。' if p.get('women') else '微糖 1/3 Sugar 是台灣真人審核、重視隱私的甜心交友平台，開站期間所有功能免費，僅限 18 歲以上。'))
     sections = ''.join(f"<h2>{e(h)}</h2>" + ''.join(blk(x) for x in ps) for h, ps in p['sections'])
     faq = ''.join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in p['faq'])
     k = [o['slug'] for o in PAGES].index(p['slug']) if p['slug'] in [o['slug'] for o in PAGES] else -1
