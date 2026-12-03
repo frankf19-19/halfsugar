@@ -473,3 +473,36 @@ html[data-skin=a] .hero .tagline,html[data-skin=c] .hero .tagline{margin-bottom:
   html[data-skin=b] .bnav a.active svg{stroke:#1A130C!important}
   html[data-skin=b] .bnav .badge{background:#C0392B!important;color:#fff!important}
 }
+
+/* ===== 風格選擇：頂部按鈕＋底部選單 ===== */
+.skinbtn{display:inline-grid!important;place-items:center;width:36px;height:36px;border-radius:50%;border:1px solid currentColor!important;margin-right:8px;opacity:.9;text-decoration:none!important;padding:0!important;vertical-align:middle;cursor:pointer;background:transparent;color:inherit}
+.skinbtn svg{width:18px;height:18px;stroke:currentColor;fill:none;stroke-width:1.6}
+#nav .skinbtn{margin:0 6px 0 2px;width:34px;height:34px}
+.skinov{position:fixed;inset:0;z-index:400;background:rgba(10,10,10,.5);-webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);display:flex;align-items:flex-end;justify-content:center;animation:skf .2s ease}
+@keyframes skf{from{opacity:0}to{opacity:1}}
+@keyframes sku{from{transform:translateY(40px);opacity:.6}to{transform:none;opacity:1}}
+.skinsheet{width:100%;max-width:520px;background:#fff;color:#111;border-radius:28px 28px 0 0;padding:12px 20px calc(20px + env(safe-area-inset-bottom));animation:sku .28s cubic-bezier(.2,.8,.2,1);max-height:92dvh;overflow:auto}
+@media(min-width:720px){.skinov{align-items:center}.skinsheet{border-radius:28px}}
+.skinsheet .grab{width:40px;height:4px;border-radius:2px;background:#DDD;margin:0 auto 14px}
+.skinsheet h3{font-family:"Noto Serif TC",serif;font-weight:300;font-size:24px;letter-spacing:.14em;text-align:center}
+.skinsheet .hint{text-align:center;font-size:12.5px;color:#8A8A8A;margin:6px 0 16px;letter-spacing:.04em}
+.skopt{display:flex;gap:14px;align-items:center;width:100%;text-align:left;border:1.5px solid #E6E3DE;border-radius:20px;padding:12px;margin-bottom:10px;background:#fff;cursor:pointer;transition:border-color .2s,box-shadow .2s}
+.skopt.on{border-color:#111;box-shadow:0 10px 24px -16px rgba(0,0,0,.5)}
+.skopt .pv{flex:none;width:74px;height:110px;border-radius:14px;overflow:hidden;position:relative;box-shadow:0 0 0 1px rgba(0,0,0,.08)}
+.skopt .pv i{position:absolute;display:block}
+.skopt .tx{flex:1;min-width:0}
+.skopt b{display:block;font-family:"Noto Serif TC",serif;font-weight:400;font-size:18px;letter-spacing:.1em}
+.skopt small{display:block;font-size:12.5px;color:#777;line-height:1.7;margin-top:4px}
+.skopt .ck{flex:none;width:26px;height:26px;border-radius:50%;border:1.5px solid #CFCAC3;display:grid;place-items:center;color:transparent}
+.skopt.on .ck{background:#111;border-color:#111;color:#fff}
+.skopt .ck svg{width:14px;height:14px;stroke:currentColor;fill:none;stroke-width:2.4}
+.skdone{display:block;width:100%;height:52px;border-radius:999px;background:#111;color:#fff;font-size:15px;letter-spacing:.3em;margin-top:6px;cursor:pointer;border:0}
+/* 預覽縮圖 */
+.pv-a{background:#fff}.pv-a .p{inset:0 0 50% 0;background:#888 center/cover}.pv-a .t1{left:8px;top:62%;width:44px;height:7px;background:#111;border-radius:2px}.pv-a .t2{left:8px;top:72%;width:56px;height:4px;background:#BBB}.pv-a .t3{left:8px;top:82%;width:34px;height:12px;border-radius:6px;background:#111}
+.pv-b{background:#0B0B0C}.pv-b .p{inset:0;background:#333 center/cover;opacity:.75}.pv-b .t1{left:16px;right:16px;top:58%;height:7px;background:#EDE8E1;border-radius:2px}.pv-b .t2{left:22px;right:22px;top:68%;height:3px;background:#C8A97E}.pv-b .t3{left:14px;right:14px;top:80%;height:12px;border-radius:6px;border:1px solid #C8A97E}
+.pv-c{background:#F3F2F0}.pv-c .p{left:6px;top:8px;width:36px;height:56px;border-radius:7px;background:#888 center/cover}.pv-c .p2{right:6px;top:8px;width:26px;height:27px;border-radius:7px;background:#555}.pv-c .p3{right:6px;top:37px;width:26px;height:27px;border-radius:7px;background:#999}.pv-c .t1{left:8px;top:72%;width:40px;height:6px;background:#141414;border-radius:2px}.pv-c .t3{left:8px;right:8px;top:84%;height:11px;border-radius:5px;background:#141414}
+html[data-theme=dark] .skinsheet{background:#1A1918;color:#F3ECE6}
+html[data-theme=dark] .skopt{background:#232120;border-color:#3A3633}
+html[data-theme=dark] .skopt.on{border-color:#C8A97E}
+html[data-theme=dark] .skopt.on .ck{background:#C8A97E;border-color:#C8A97E;color:#1A130C}
+html[data-theme=dark] .skdone{background:linear-gradient(180deg,#D9BE93,#B8935A);color:#1A130C}
