@@ -407,9 +407,9 @@ html[data-skin=c]:not([data-theme=dark]) .card,html[data-skin=c]:not([data-theme
   html[data-skin=c] .hero{background:#F3F2F0!important;display:block!important;height:auto!important;min-height:100svh}
   html[data-skin=c] .hero::after{display:none!important}
   html[data-skin=c] .hero .pn{position:absolute!important;display:block!important;opacity:1!important;animation:none!important;border-radius:22px;filter:grayscale(1) contrast(1.05)!important}
-  html[data-skin=c] .hero .pn:nth-child(1){top:66px;left:14px;width:calc(55% - 19px);height:calc(48svh - 4px)}
-  html[data-skin=c] .hero .pn:nth-child(2){top:66px;right:14px;width:calc(45% - 9px);height:calc(24svh - 9px)}
-  html[data-skin=c] .hero .pn:nth-child(3){top:calc(66px + 24svh);right:14px;width:calc(45% - 9px);height:calc(24svh - 4px)}
+  html[data-skin=c] .hero .pn:nth-child(1){top:66px;left:14px;right:auto;bottom:auto;width:calc(55% - 19px);height:calc(48svh - 4px)}
+  html[data-skin=c] .hero .pn:nth-child(2){top:66px;right:14px;left:auto;bottom:auto;width:calc(45% - 9px);height:calc(24svh - 9px)}
+  html[data-skin=c] .hero .pn:nth-child(3){top:calc(66px + 24svh);right:14px;left:auto;bottom:auto;width:calc(45% - 9px);height:calc(24svh - 4px)}
   html[data-skin=c] .hero .over{position:relative!important;inset:auto!important;margin-top:calc(66px + 48svh + 10px);color:#141414!important;align-items:stretch!important;justify-content:flex-start!important;text-align:left!important;padding:6px 24px 120px!important}
   html[data-skin=c] .hero .over::before{display:none}
   html[data-skin=c] .hero .en{display:none!important}
@@ -445,3 +445,6 @@ html[data-skin=c][data-theme=dark] .modal .box:has(.pm){background:#121111}
 html[data-theme=dark] .skinsw button{background:#1E1C1B;color:#EEE;border-color:#3A3633}
 html[data-theme=dark] .skinsw button.on{border-color:#C8A97E;box-shadow:inset 0 0 0 1px #C8A97E}
 .skinlbl{margin-top:18px;font-size:12px;letter-spacing:.14em;color:#8C8C8C}
+
+.hero .sub{margin-top:6px}
+html[data-skin=a] .hero .tagline,html[data-skin=c] .hero .tagline{margin-bottom:10px!important}
