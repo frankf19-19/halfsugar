@@ -448,3 +448,28 @@ html[data-theme=dark] .skinsw button.on{border-color:#C8A97E;box-shadow:inset 0 
 
 .hero .sub{margin-top:6px}
 html[data-skin=a] .hero .tagline,html[data-skin=c] .hero .tagline{margin-bottom:10px!important}
+
+/* ===== 底部導覽列：每一格都看得出可以按（圖示＋文字、選中有底色） ===== */
+@media(max-width:719px){
+  html[data-skin] .bnav a{gap:3px!important;font-size:11px!important;letter-spacing:.06em!important;padding:6px 0 4px!important;font-weight:500}
+  html[data-skin] .bnav a .bi{display:grid!important;place-items:center;width:52px;height:32px;border-radius:16px;transition:background .2s,color .2s}
+  html[data-skin] .bnav a svg{width:22px!important;height:22px!important;stroke-width:1.7!important;fill:none!important;stroke:currentColor!important}
+  html[data-skin] .bnav a .bt{border:0!important;padding:0!important}
+  /* A 雜誌精品、C 交友 App：白底，未選深灰，選中黑色膠囊白圖示 */
+  html[data-skin=a] .bnav a,html[data-skin=c] .bnav a{color:#5A5A5A!important}
+  html[data-skin=a] .bnav a.active,html[data-skin=c] .bnav a.active{color:#111!important}
+  html[data-skin=a] .bnav a.active .bi,html[data-skin=c] .bnav a.active .bi{background:#111!important;color:#fff!important}
+  html[data-skin=a] .bnav a.active svg,html[data-skin=c] .bnav a.active svg{stroke:#fff!important}
+  html[data-skin=a] .bnav{padding:8px 4px calc(8px + env(safe-area-inset-bottom))!important;box-shadow:0 -6px 20px -14px rgba(0,0,0,.25)!important}
+  html[data-skin=a] .bnav .badge,html[data-skin=c] .bnav .badge{position:absolute!important;top:2px!important;left:calc(50% + 8px)!important;background:#C0392B!important;color:#fff!important;margin:0}
+  html[data-theme=dark][data-skin=a] .bnav a,html[data-theme=dark][data-skin=c] .bnav a{color:#B5AFA8!important}
+  html[data-theme=dark][data-skin=a] .bnav a.active .bi,html[data-theme=dark][data-skin=c] .bnav a.active .bi{background:#F3ECE6!important}
+  html[data-theme=dark][data-skin=a] .bnav a.active svg,html[data-theme=dark][data-skin=c] .bnav a.active svg{stroke:#111!important}
+  html[data-theme=dark][data-skin=a] .bnav a.active,html[data-theme=dark][data-skin=c] .bnav a.active{color:#F3ECE6!important}
+  /* B 私人會所：未選淺灰，選中金色膠囊 */
+  html[data-skin=b] .bnav a{color:#B9B2A8!important}
+  html[data-skin=b] .bnav a.active{color:#E9D4B0!important}
+  html[data-skin=b] .bnav a.active .bi{background:linear-gradient(180deg,#D9BE93,#B8935A)!important}
+  html[data-skin=b] .bnav a.active svg{stroke:#1A130C!important}
+  html[data-skin=b] .bnav .badge{background:#C0392B!important;color:#fff!important}
+}
