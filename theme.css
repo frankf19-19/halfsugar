@@ -514,3 +514,9 @@ html[data-skin=b] .skinbtn{background:linear-gradient(180deg,#D9BE93,#B8935A)!im
 html[data-skin=b] .skinbtn svg{stroke:#1A130C!important}
 html:not([data-skin=b]) body:not(.home) .topbar .skinbtn,html:not([data-skin=b]) body.home.scrolled .topbar .skinbtn{box-shadow:0 0 0 1px #DDD9D3,0 2px 8px -4px rgba(0,0,0,.2)}
 html[data-skin=b] .topbar .skinbtn{box-shadow:none}
+.tabs{border-radius:22px!important}
+html[data-theme=dark] .authwrap .assure{background:#1E1C1B!important;color:#DDD6CE!important;border:1px solid #34302D!important;border-radius:16px}
+html[data-skin=b] .authwrap .assure li::before{color:#C8A97E!important}
+html[data-theme=dark] .authwrap .tabs{background:#1E1C1B!important}
+html[data-theme=dark] .authwrap .tabs button.on{background:#2E2B29!important;color:#F3ECE6!important}
+html[data-theme=dark] .authwrap .form input:not([type=checkbox]):not([type=radio]){border-radius:14px!important}
