@@ -4,7 +4,7 @@ import pathlib, re
 R = pathlib.Path(__file__).resolve().parent.parent
 s = (R/'index.html').read_text(encoding='utf-8')
 s = s.replace('<meta name="robots" content="index,follow">', '<meta name="robots" content="noindex,nofollow">', 1)
-s = s.replace('</head>', '<link rel="stylesheet" href="/preview/theme.css?v=5">\n</head>', 1)
+s = s.replace('</head>', '<link rel="stylesheet" href="/preview/theme.css?v=6">\n</head>', 1)
 
 SH='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">'
 TR=('<div class="trust">'
@@ -22,3 +22,7 @@ print('hero repl', n1, n2, n3)
 s = s.replace('#B04A62','#A8686A').replace('#b04a62','#A8686A').replace('#A63F58','#9A5E5E').replace('rgba(176,74,98','rgba(184,147,90')
 (R/'preview'/'index.html').write_text(s, encoding='utf-8')
 print('ok')
+# 內嵌程式改過，重算預覽頁的 CSP 雜湊
+src = (R/'tools'/'build_csp.py').read_text(encoding='utf-8')
+src = src.replace("P = pathlib.Path(__file__).resolve().parent.parent / 'index.html'", "P = pathlib.Path(%r)" % str(R/'preview'/'index.html'))
+exec(compile(src, 'build_csp_preview', 'exec'), {'__name__':'__main__'})
