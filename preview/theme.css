@@ -81,3 +81,6 @@ html:not([data-theme=dark]) body:not(.home) .topbar :is(.tbout,.nav a[data-logou
 .bnav a.active svg{stroke:var(--champ)!important;fill:rgba(184,147,90,.16)!important}
 .bnav a.active::after{display:none}
 html[data-theme=dark] .bnav a.active svg{stroke:#D8BC8C!important;fill:rgba(216,188,140,.18)!important}
+html:not([data-theme=dark]) body.home:not(.scrolled) .topbar{background:linear-gradient(180deg,rgba(30,20,16,.5),rgba(30,20,16,0))!important;border-bottom-color:transparent!important;box-shadow:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+html:not([data-theme=dark]) body.home:not(.scrolled) .topbar :is(.logo,.mnav a,.nav a){color:#fff!important}
+@media(max-width:719px){.hero .over{padding-bottom:calc(96px + env(safe-area-inset-bottom))!important}}
