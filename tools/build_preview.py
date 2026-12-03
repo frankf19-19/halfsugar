@@ -4,7 +4,7 @@ import pathlib, re
 R = pathlib.Path(__file__).resolve().parent.parent
 s = (R/'index.html').read_text(encoding='utf-8')
 s = s.replace('<meta name="robots" content="index,follow">', '<meta name="robots" content="noindex,nofollow">', 1)
-s = s.replace('</head>', '<link rel="stylesheet" href="/preview/theme.css?v=9">\n</head>', 1)
+s = s.replace('</head>', '<link rel="stylesheet" href="/preview/theme.css?v=10">\n</head>', 1)
 
 SH='<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">'
 TR=('<div class="trust">'
