@@ -71,3 +71,13 @@ html:not([data-theme=dark]) .hero .forw{color:#7A5A54!important;text-decoration-
 .hero .forw{display:block;margin-top:12px}
 html:not([data-theme=dark]) .hero .btn.light.primary{min-width:170px}
 @media(min-width:900px){html:not([data-theme=dark]) .hero::after{background:linear-gradient(180deg,rgba(30,20,16,.4) 0,rgba(30,20,16,0) 18%,rgba(247,242,236,0) 34%,rgba(247,242,236,.88) 56%,var(--ivory) 68%)!important}}
+/* 手機頂部：象牙白＋深可可字 */
+html:not([data-theme=dark]) body:not(.home) .topbar,html:not([data-theme=dark]) body.home.scrolled .topbar{background:rgba(247,242,236,.94)!important;border-bottom-color:var(--rule)!important;box-shadow:none!important;-webkit-backdrop-filter:blur(12px)!important;backdrop-filter:blur(12px)!important}
+html:not([data-theme=dark]) body:not(.home) .topbar :is(.logo,.mnav a,.nav a),html:not([data-theme=dark]) body.home.scrolled .topbar :is(.logo,.mnav a,.nav a){color:var(--ink)!important}
+html:not([data-theme=dark]) body:not(.home) .topbar .logo em,html:not([data-theme=dark]) body.home.scrolled .topbar .logo em{color:var(--grey2)!important}
+html:not([data-theme=dark]) body:not(.home) .topbar :is(.tbout,.nav a[data-logout]),html:not([data-theme=dark]) body.home.scrolled .topbar :is(.tbout,.nav a[data-logout]){border-color:#D8C9BB!important;color:var(--ink)!important}
+/* 底部導覽列選中：香檳金 */
+.bnav a.active .bi{background:rgba(184,147,90,.14)!important}
+.bnav a.active svg{stroke:var(--champ)!important;fill:rgba(184,147,90,.16)!important}
+.bnav a.active::after{display:none}
+html[data-theme=dark] .bnav a.active svg{stroke:#D8BC8C!important;fill:rgba(216,188,140,.18)!important}

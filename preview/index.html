@@ -50,7 +50,7 @@ try{ matchMedia('(prefers-color-scheme: dark)').addEventListener('change', ()=>a
 <style>
 :root{
   --white:#FFFFFF; --paper:#F7F6F4; --black:#000; --ink:#1A1A1A; --grey:#5F5F5F; --grey2:#6E6E6E;
-  --rule:#E3E1DD; --wine:#B04A62; --ok:#3E7A55; --warn:#8A5E18; --bad:#A33A3A;
+  --rule:#E3E1DD; --wine:#A8686A; --ok:#3E7A55; --warn:#8A5E18; --bad:#A33A3A;
   /* 舊變數對應 */
   --bg:var(--white); --bg2:var(--paper); --card:var(--white); --text:var(--ink); --muted:var(--grey); --dim:var(--grey2);
   --line:var(--rule); --hair:var(--rule); --gold:var(--wine); --gold2:var(--ink); --cream:var(--white); --sand:var(--wine);
@@ -147,13 +147,13 @@ body.home.scrolled .topbar .logo,body.home.scrolled .topbar .nav a,body.home.scr
 .aphs .g{position:relative}.gallery.aphs .g .st{top:6px;bottom:auto}
 .aphb{position:absolute;left:0;right:0;bottom:0;display:flex}
 .aphb button{flex:1;padding:10px 0;min-height:40px;border:0;font-size:15px;color:#fff;cursor:pointer}
-.aphb .pok{background:rgba(26,26,26,.82)}.aphb .pno{background:rgba(176,74,98,.88)}
+.aphb .pok{background:rgba(26,26,26,.82)}.aphb .pno{background:rgba(184,147,90,.88)}
 .aphs .g .admth{bottom:46px}
-.admth.blv{width:56%;max-width:130px;border-color:#A63F58;font-weight:700}
-.reblur{position:absolute;right:4px;top:4px;z-index:2;background:#A63F58;color:#fff;border:0;padding:6px 10px;font-size:12px;cursor:pointer}
-.lockwarn{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:4px;background:#A63F58;color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;vertical-align:2px;white-space:nowrap}
-.lockbox{border-left:4px solid #A63F58;background:rgba(166,63,88,.08);padding:10px 14px;font-size:14px;line-height:1.6;color:var(--ink)}
-.lockbox b{color:#A63F58}
+.admth.blv{width:56%;max-width:130px;border-color:#9A5E5E;font-weight:700}
+.reblur{position:absolute;right:4px;top:4px;z-index:2;background:#9A5E5E;color:#fff;border:0;padding:6px 10px;font-size:12px;cursor:pointer}
+.lockwarn{display:inline-block;margin-left:8px;padding:2px 8px;border-radius:4px;background:#9A5E5E;color:#fff;font-size:12px;font-weight:700;letter-spacing:.06em;vertical-align:2px;white-space:nowrap}
+.lockbox{border-left:4px solid #9A5E5E;background:rgba(166,63,88,.08);padding:10px 14px;font-size:14px;line-height:1.6;color:var(--ink)}
+.lockbox b{color:#9A5E5E}
 html[data-theme=dark] .lockbox{background:rgba(217,138,157,.12)} html[data-theme=dark] .lockbox b{color:#E79AAE}   /* 小圖往上移，不要蓋在 ✕ 退件鍵上 */
 .pvstep{padding:14px 0;border-top:1px solid var(--rule)}.pvstep p{font-size:14px;margin:6px 0 10px;line-height:1.8}
 .pvtask{color:var(--wine);font-weight:500}
@@ -202,7 +202,7 @@ input.otp{font-size:24px;letter-spacing:.5em;text-align:center;font-variant-nume
 .hfaq .fmore{margin-top:34px;text-align:center;font-size:14px}.hfaq .fmore a{display:inline-block;margin:0 10px;padding:10px 2px;color:var(--ink);text-underline-offset:4px}
 @media(max-width:719px){.hfaq{padding:70px 22px 80px}}
 .authwrap .assure{list-style:none;margin:0 0 22px;padding:14px 16px;background:var(--paper);font-size:13px;line-height:1.9;color:var(--text)}.authwrap .assure li::before{content:"✓";color:var(--wine);margin-right:8px}
-.intro a.more{color:var(--wine,#A63F58);text-underline-offset:4px;font-size:15px}
+.intro a.more{color:var(--wine,#9A5E5E);text-underline-offset:4px;font-size:15px}
 @media(max-width:719px){.intro{padding:90px 22px 80px}}
 
 .chapter{display:grid;grid-template-columns:1fr;align-items:center}
@@ -418,14 +418,14 @@ button.tag.on{background:var(--ink);color:var(--white)}
 .tabs{display:flex;gap:4px;border-bottom:1px solid var(--rule);margin-bottom:24px;overflow:auto}
 .tabs button{padding:12px 14px;color:var(--grey);font-size:13px;letter-spacing:.16em;border-bottom:1px solid transparent;margin-bottom:-1px;white-space:nowrap}
 .tabs button.on{color:var(--ink);border-color:var(--ink)}
-.tabs button .dot{display:inline-block;min-width:18px;height:18px;line-height:18px;border-radius:9px;background:var(--rose,#B04A62);color:#fff;font-style:normal;font-size:11px;letter-spacing:0;margin-left:6px;padding:0 5px;vertical-align:1px}
+.tabs button .dot{display:inline-block;min-width:18px;height:18px;line-height:18px;border-radius:9px;background:var(--rose,#A8686A);color:#fff;font-style:normal;font-size:11px;letter-spacing:0;margin-left:6px;padding:0 5px;vertical-align:1px}
 .admtabs{flex-wrap:wrap}
 @media(max-width:640px){.admtabs{display:grid;grid-template-columns:repeat(3,1fr);gap:0}.admtabs button{text-align:center;padding:12px 4px;letter-spacing:.08em}}
 .metabs{margin:20px 0 16px;position:sticky;top:var(--hdr,66px);scroll-margin-top:calc(var(--hdr,66px) + 8px);background:var(--white);z-index:5}
 .metabs button{flex:1;text-align:center;border-bottom-width:2px}
 .todo{display:flex;flex-wrap:wrap;gap:8px;border-top:1px solid var(--rule);padding-top:14px}
 .todo .td{font-size:13px;padding:8px 12px;border:1px solid var(--rule);color:var(--ink);display:inline-flex;gap:6px;align-items:center;min-height:38px}
-.todo .td span{color:var(--rose,#B04A62)}
+.todo .td span{color:var(--rose,#A8686A)}
 .todo .td.done{color:var(--grey);border-style:dashed}
 .todo .td.done span{color:#3a7a52}
 .bnav{position:fixed;bottom:0;left:0;right:0;z-index:49;display:flex;background:#fff;border-top:1px solid var(--rule);padding-bottom:env(safe-area-inset-bottom)}
@@ -1271,7 +1271,7 @@ html:not([data-theme=dark]) .btn.primary:hover{background:#262626;border-color:#
 .vipcta{margin-top:22px}.vipcta .btn{width:100%;background:#fff!important;color:#111!important;border-color:#fff!important}
 html[data-theme=dark] .pl2.vip{background:#ECE7E1;color:#1A1918;border-color:#ECE7E1}
 html[data-theme=dark] .pl2.vip li b{color:#111} html[data-theme=dark] .pl2.vip li{border-top-color:rgba(0,0,0,.1)}
-html[data-theme=dark] .pl2.vip .who,html[data-theme=dark] .pl2.vip li::before{color:#A63F58}
+html[data-theme=dark] .pl2.vip .who,html[data-theme=dark] .pl2.vip li::before{color:#9A5E5E}
 html[data-theme=dark] .pl2.vip .alt,html[data-theme=dark] .pl2.vip .price .was{color:#6B6560}
 html[data-theme=dark] .vipcta .btn{background:#111!important;color:#fff!important;border-color:#111!important}
 .plcmp{margin-top:40px}
@@ -1297,8 +1297,8 @@ html[data-theme=dark] .plcmp .v{background:rgba(255,255,255,.05)}
 .bnav a svg{width:22px;height:22px;stroke-width:1.6}
 .bnav a.active{color:var(--ink);font-weight:600}
 .bnav a.active::before{display:none}
-.bnav a.active .bi{background:rgba(176,74,98,.13)}
-.bnav a.active svg{stroke:#A63F58;fill:rgba(176,74,98,.20);stroke-width:1.9}
+.bnav a.active .bi{background:rgba(184,147,90,.13)}
+.bnav a.active svg{stroke:#9A5E5E;fill:rgba(184,147,90,.20);stroke-width:1.9}
 .bnav a:active .bi{background:rgba(0,0,0,.06)}
 .bnav a:active{opacity:1}
 .bnav .badge{top:1px;left:calc(50% + 7px)}
@@ -1318,14 +1318,14 @@ html[data-theme=dark] .bnav a.active svg{stroke:#EBA3B4;fill:rgba(235,163,180,.2
 .pq{border:1px solid var(--rule);padding:14px 16px 12px;background:var(--paper,#FAF8F6)}
 .pq .q{font-size:12px;letter-spacing:.12em;color:var(--grey);margin:0 0 6px}
 .pq .a{font-family:"Noto Serif TC",serif;font-size:17px;line-height:1.6;margin:0;color:var(--ink);overflow-wrap:anywhere}
-.pq .pqr{margin-top:4px;min-height:44px;background:none;border:0;padding:4px 0;font:inherit;font-size:13px;color:var(--rose,#B04A62);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.pq .pqr{margin-top:4px;min-height:44px;background:none;border:0;padding:4px 0;font:inherit;font-size:13px;color:var(--rose,#A8686A);cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .dtype{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:0}
 .dtype b{font-family:"Noto Serif TC",serif;font-weight:500;font-size:20px;letter-spacing:.12em;border-bottom:1px solid var(--ink);padding-bottom:2px}
 .dtype span{font-size:13px;color:var(--grey)}
-.sbanner{margin:16px 0 0;padding:12px 14px;border:1px solid var(--rose,#B04A62);color:var(--rose,#B04A62);font-size:14px;letter-spacing:.06em;text-align:center}
+.sbanner{margin:16px 0 0;padding:12px 14px;border:1px solid var(--rose,#A8686A);color:var(--rose,#A8686A);font-size:14px;letter-spacing:.06em;text-align:center}
 .slk{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;margin-top:4px;background:none;border:0;padding:4px;font:inherit;font-size:13px;color:var(--ink);cursor:pointer;line-height:1.4;flex-wrap:wrap}
 .slk small{font-size:11px;color:var(--grey);letter-spacing:.02em}
-.slk.on{color:var(--rose,#B04A62)}
+.slk.on{color:var(--rose,#A8686A)}
 .slk:disabled{opacity:.45;cursor:not-allowed}
 .picks{margin:0 0 22px}
 .pkhd{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin:0 0 10px}
@@ -1444,7 +1444,7 @@ html[data-theme=dark]{--fieldbg:#1B1A19;--soft:0 1px 2px rgba(0,0,0,.3),0 10px 2
 .banner{border-radius:var(--r-md)!important}
 /* 輸入欄位 */
 input:not([type=checkbox]):not([type=radio]):not([type=file]):not([type=range]):not(.vh),select,textarea{border-radius:var(--r-sm)!important;background-color:var(--fieldbg)!important;transition:border-color .2s,box-shadow .2s,background-color .2s}
-input:not([type=checkbox]):not([type=radio]):not([type=file]):focus,select:focus,textarea:focus{background-color:var(--card)!important;border-color:var(--ink)!important;box-shadow:0 0 0 3px rgba(176,74,98,.12)!important}
+input:not([type=checkbox]):not([type=radio]):not([type=file]):focus,select:focus,textarea:focus{background-color:var(--card)!important;border-color:var(--ink)!important;box-shadow:0 0 0 3px rgba(184,147,90,.12)!important}
 /* 卡片區塊 */
 .card{border-radius:var(--r-lg)!important;border-color:transparent!important;box-shadow:var(--soft)}
 /* 分頁：改成膠囊式切換 */
@@ -1463,7 +1463,7 @@ button.tag,.tag{border-radius:999px!important}
 .sortbar select{border-radius:999px!important}
 /* 訊息列表 */
 .list .item{border-radius:var(--r-md);transition:background .2s}
-.list .item .avatar,.chat .avatar{box-shadow:0 0 0 2px var(--card),0 0 0 3px rgba(176,74,98,.18)}
+.list .item .avatar,.chat .avatar{box-shadow:0 0 0 2px var(--card),0 0 0 3px rgba(184,147,90,.18)}
 .list .item.unread .t{font-weight:600}
 .ucount{border-radius:999px!important}
 /* 聊天 */
@@ -1503,7 +1503,7 @@ html[data-theme=dark] .spamtip{background:#2A1E21;border-color:#4A2E36;color:#E9
   .filters select,.filters .fbtn,#fMore{flex:0 0 auto!important;width:auto!important;min-width:0!important;height:38px!important;min-height:38px!important;border-radius:999px!important;font-size:13.5px!important;letter-spacing:.04em!important;padding:0 30px 0 15px!important;background-color:#fff!important;border:1px solid rgba(20,16,18,.12)!important;box-shadow:0 1px 2px rgba(20,16,18,.04);field-sizing:content;max-width:11em}
   @supports not (field-sizing:content){.filters select{max-width:8.4em!important;text-overflow:ellipsis}}
   .filters .fbtn,#fMore{padding:0 16px!important;background:#141012!important;color:#fff!important;border-color:#141012!important}
-  #fMore b{background:#B04A62;color:#fff;border-radius:999px;font-size:11px;padding:1px 6px;margin-left:6px}
+  #fMore b{background:#A8686A;color:#fff;border-radius:999px;font-size:11px;padding:1px 6px;margin-left:6px}
   .phd p{font-size:12.5px;line-height:1.7}
 }
 .pcard.skel{pointer-events:none;box-shadow:none!important}
@@ -1527,14 +1527,14 @@ html[data-theme=dark] .spamtip{background:#2A1E21;border-color:#4A2E36;color:#E9
 html[data-theme=dark] .modal .x{background:rgba(30,28,27,.7)!important;color:#eee;border-color:rgba(255,255,255,.12)!important}
 /* 聊天室 */
 .chat .hd{padding:6px 0 12px}
-.chat .hd .avatar{box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(176,74,98,.35)}
+.chat .hd .avatar{box-shadow:0 0 0 2px #fff,0 0 0 3px rgba(184,147,90,.35)}
 .chat .msgs{gap:8px;padding:16px 4px}
 .chat .day{background:rgba(20,16,18,.05);padding:3px 12px;border-radius:999px;letter-spacing:.1em}
 .msg.them:not(.hasimg):not(.recalled){background:#fff!important;border:1px solid rgba(20,16,18,.07);box-shadow:0 1px 3px rgba(20,16,18,.05)}
 .msg.me:not(.hasimg):not(.recalled){background:#141012!important;box-shadow:0 2px 6px rgba(20,16,18,.12)}
 .chat form{align-items:center;gap:6px;padding-top:10px}
 .chat form input,.chat form textarea{background:#F3F0EC!important;border:1px solid transparent!important;border-radius:999px!important;padding:11px 18px!important;font-size:15px;transition:border-color .2s,background-color .2s}
-.chat form input:focus,.chat form textarea:focus{background:#fff!important;border-color:rgba(176,74,98,.35)!important;box-shadow:0 0 0 3px rgba(176,74,98,.1);outline:0}
+.chat form input:focus,.chat form textarea:focus{background:#fff!important;border-color:rgba(184,147,90,.35)!important;box-shadow:0 0 0 3px rgba(184,147,90,.1);outline:0}
 .chat form .btn{border-radius:999px!important;min-height:44px;padding:0 20px!important;background:#141012!important;color:#fff!important;border-color:#141012!important}
 html[data-theme=dark] .msg.them:not(.hasimg):not(.recalled){background:#1F1D1B!important;border-color:rgba(255,255,255,.06)}
 html[data-theme=dark] .chat form input{background:#1F1D1B!important}
@@ -1550,7 +1550,7 @@ html[data-theme=dark] .mehd{background:linear-gradient(160deg,#2A2225 0%,#1E1C1B
 .fareas button{flex:1 1 0!important;border:0!important;background:transparent!important;color:#6B6466!important;border-radius:999px!important;padding:9px 6px!important;font-size:14px!important;letter-spacing:.06em!important;min-height:0!important;transition:background-color .2s,color .2s,box-shadow .2s}
 .fareas button.on{background:#fff!important;color:#141012!important;box-shadow:0 1px 3px rgba(20,16,18,.1)}
 html[data-theme=dark] .fareas{background:#24211F!important} html[data-theme=dark] .fareas button.on{background:#3A3633!important;color:#fff!important}
-.empty .serif::before,.chempty .serif::before{content:"";display:block;width:56px;height:56px;margin:0 auto 18px;border-radius:50%;background:#F7EEF0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B04A62' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z'/%3E%3C/svg%3E") center/26px no-repeat;box-shadow:inset 0 0 0 1px rgba(176,74,98,.15)}
+.empty .serif::before,.chempty .serif::before{content:"";display:block;width:56px;height:56px;margin:0 auto 18px;border-radius:50%;background:#F7EEF0 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23B04A62' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 20s-7.5-4.6-7.5-10.2A4.3 4.3 0 0 1 12 7.3a4.3 4.3 0 0 1 7.5 2.5C19.5 15.4 12 20 12 20z'/%3E%3C/svg%3E") center/26px no-repeat;box-shadow:inset 0 0 0 1px rgba(184,147,90,.15)}
 .empty{padding:56px 12px 40px!important}
 .empty .muted{max-width:300px;margin-left:auto;margin-right:auto;line-height:1.8}
 .topbar{box-shadow:0 1px 0 rgba(255,255,255,.06),0 6px 18px rgba(0,0,0,.12)}
@@ -1563,7 +1563,7 @@ html[data-theme=dark] .fitem{background:#1F1D1B;border-color:rgba(255,255,255,.0
 .dcard{border:0!important;border-radius:20px;overflow:hidden;box-shadow:0 1px 2px rgba(20,16,18,.04),0 10px 28px rgba(20,16,18,.07)}
 .dnotes li{border-top-color:rgba(20,16,18,.07)!important}
 .dnotes b{display:flex!important;align-items:center;gap:8px}
-.dnotes b::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:#B04A62 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
+.dnotes b::before{content:"";flex:none;width:18px;height:18px;border-radius:50%;background:#A8686A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M6 12.5l4 4 8-9'/%3E%3C/svg%3E") center/12px no-repeat}
 .authwrap .tabs{background:#EFEBE6;border-radius:999px;padding:4px;display:flex;gap:4px;border:0!important;margin-bottom:18px}
 .authwrap .tabs button{flex:1;border:0!important;border-radius:999px!important;background:transparent!important;color:#6B6466!important;padding:10px 0!important;font-size:15px;letter-spacing:.1em}
 .authwrap .tabs button.on{background:#fff!important;color:#141012!important;box-shadow:0 1px 3px rgba(20,16,18,.1)}
@@ -1592,10 +1592,10 @@ html:has(body.modal-open){overscroll-behavior:none}.modal{overscroll-behavior:co
 .cvlist .item.cvo:active{transform:scale(.985)}
 .cvav{position:relative;flex:none;width:54px;height:46px}
 .cvav i{position:absolute;width:36px;height:36px;background-size:cover;background-position:center;border-radius:50%;display:flex;align-items:center;justify-content:center;font-style:normal;font-size:13px;color:#fff;border:2px solid #fff;font-family:var(--sans)}
-.cvav i:first-child{left:0;top:0;background-color:#141012}.cvav i:last-child{right:0;bottom:0;background-color:#B04A62}.cvav i.has{color:transparent;box-shadow:0 1px 3px rgba(20,16,18,.18)}
+.cvav i:first-child{left:0;top:0;background-color:#141012}.cvav i:last-child{right:0;bottom:0;background-color:#A8686A}.cvav i.has{color:transparent;box-shadow:0 1px 3px rgba(20,16,18,.18)}
 .cvt{display:flex;align-items:center;gap:6px;min-width:0;font-size:15px;font-weight:600;letter-spacing:.02em;color:#141012}
 .cvn{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;flex:0 1 auto;min-width:0}
-.cvx{flex:none;color:#B04A62;font-weight:400;font-size:13px}
+.cvx{flex:none;color:#A8686A;font-weight:400;font-size:13px}
 .cvs{font-size:13.5px;color:#6B6466;margin-top:4px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 .cvm{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .cvc{font-size:11.5px;padding:2px 9px;border-radius:999px;background:#F3F0EC;color:#6B6466}
@@ -1629,7 +1629,7 @@ html[data-theme=dark] .admtabs button{background:#24211F!important;color:#bbb!im
 .chat form .chph{width:36px!important;height:40px!important;color:#8A8580!important}
 .chat form .chph svg{width:22px!important;height:22px!important}
 .chat form #chIn{flex:1;min-width:0;margin:0 4px}
-.chat form #chSend{flex:none;width:44px;height:44px;min-height:44px!important;padding:0!important;border-radius:50%!important;display:flex;align-items:center;justify-content:center;background:#B04A62!important;border-color:#B04A62!important;transition:background-color .2s,transform .12s,opacity .2s}
+.chat form #chSend{flex:none;width:44px;height:44px;min-height:44px!important;padding:0!important;border-radius:50%!important;display:flex;align-items:center;justify-content:center;background:#A8686A!important;border-color:#A8686A!important;transition:background-color .2s,transform .12s,opacity .2s}
 .chat form #chSend svg{width:20px;height:20px;fill:none;stroke:#fff;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;margin-left:-2px}
 .chat form.empty #chSend{background:#D9D3CF!important;border-color:#D9D3CF!important}
 .chat form #chSend:active{transform:scale(.92)}
@@ -1641,14 +1641,14 @@ html[data-theme=dark] .admtabs button{background:#24211F!important;color:#bbb!im
 html[data-theme=dark] .chat .hd{background:rgba(24,22,21,.86)} html[data-theme=dark] .chat form{background:#181615} html[data-theme=dark] .tobot{background:rgba(40,37,35,.92)} html[data-theme=dark] .tobot svg{stroke:#eee}
 @media(prefers-reduced-motion:reduce){.btn.primary:hover{transform:none}}
 </style>
-<link rel="stylesheet" href="/preview/theme.css?v=2">
+<link rel="stylesheet" href="/preview/theme.css?v=3">
 </head>
 <body>
 
 <!-- 18+ 閘門 -->
 <div id="gate" class="gate hidden">
   <div class="box">
-    <div class="logo"><svg class="lm" viewBox="4 6 56 52" aria-hidden="true"><path d="M32 54 C14 42 8 32 8 23 C8 15 14 10 21 10 C26 10 30 13 32 17 Z" fill="#B04A62"/><path d="M32 54 C14 42 8 32 8 23 C8 15 14 10 21 10 C26 10 30 13 32 17 C34 13 38 10 43 10 C50 10 56 15 56 23 C56 32 50 42 32 54Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/></svg><span>微糖</span></div>
+    <div class="logo"><svg class="lm" viewBox="4 6 56 52" aria-hidden="true"><path d="M32 54 C14 42 8 32 8 23 C8 15 14 10 21 10 C26 10 30 13 32 17 Z" fill="#A8686A"/><path d="M32 54 C14 42 8 32 8 23 C8 15 14 10 21 10 C26 10 30 13 32 17 C34 13 38 10 43 10 C50 10 56 15 56 23 C56 32 50 42 32 54Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/></svg><span>微糖</span></div>
     <h2 style="margin:26px 0 12px;font-size:22px;font-weight:500">僅限年滿 18 歲的成年人</h2>
     <p class="muted small">進入即表示你已年滿 18 歲（或你所在地之法定成年年齡），並同意本站<a href="#/terms">使用條款</a>與<a href="#/privacy">隱私政策</a>。本站為成年人之間的甜心交友平台，禁止任何違法行為與業者招攬。</p>
     <div class="row mt2" style="justify-content:center">
@@ -1660,7 +1660,7 @@ html[data-theme=dark] .chat .hd{background:rgba(24,22,21,.86)} html[data-theme=d
 
 <div class="topbar">
   <div class="in">
-    <a href="#/" class="logo" aria-label="微糖甜心交友 首頁"><svg class="lm" viewBox="4 6 56 52" aria-hidden="true"><path d="M32 54 C14 42 8 32 8 23 C8 15 14 10 21 10 C26 10 30 13 32 17 Z" fill="#B04A62"/><path d="M32 54 C14 42 8 32 8 23 C8 15 14 10 21 10 C26 10 30 13 32 17 C34 13 38 10 43 10 C50 10 56 15 56 23 C56 32 50 42 32 54Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/></svg><span>微糖</span><em>甜心交友</em></a>
+    <a href="#/" class="logo" aria-label="微糖甜心交友 首頁"><svg class="lm" viewBox="4 6 56 52" aria-hidden="true"><path d="M32 54 C14 42 8 32 8 23 C8 15 14 10 21 10 C26 10 30 13 32 17 Z" fill="#A8686A"/><path d="M32 54 C14 42 8 32 8 23 C8 15 14 10 21 10 C26 10 30 13 32 17 C34 13 38 10 43 10 C50 10 56 15 56 23 C56 32 50 42 32 54Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/></svg><span>微糖</span><em>甜心交友</em></a>
     <nav class="nav" id="nav"></nav>
     <nav class="mnav" id="mnav"></nav>
   </div>
