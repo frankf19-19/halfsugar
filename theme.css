@@ -520,3 +520,8 @@ html[data-skin=b] .authwrap .assure li::before{color:#C8A97E!important}
 html[data-theme=dark] .authwrap .tabs{background:#1E1C1B!important}
 html[data-theme=dark] .authwrap .tabs button.on{background:#2E2B29!important;color:#F3ECE6!important}
 html[data-theme=dark] .authwrap .form input:not([type=checkbox]):not([type=radio]){border-radius:14px!important}
+@media(max-width:719px){
+  html[data-skin=a] .hero .pn,html[data-skin=a] .hero::after{height:50svh!important}
+  html[data-skin=a] .hero .over{margin-top:48svh!important;padding-top:24px!important}
+  html[data-skin=a] .hero .mark{font-size:40px!important}
+}
