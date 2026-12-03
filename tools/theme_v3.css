@@ -506,3 +506,11 @@ html[data-theme=dark] .skopt{background:#232120;border-color:#3A3633}
 html[data-theme=dark] .skopt.on{border-color:#C8A97E}
 html[data-theme=dark] .skopt.on .ck{background:#C8A97E;border-color:#C8A97E;color:#1A130C}
 html[data-theme=dark] .skdone{background:linear-gradient(180deg,#D9BE93,#B8935A);color:#1A130C}
+/* 風格按鈕：實心白底膠囊＋文字，深色或照片背景上都看得到 */
+.skinbtn{width:auto!important;height:34px!important;padding:0 12px 0 10px!important;border-radius:999px!important;border:0!important;background:#fff!important;color:#111!important;opacity:1!important;display:inline-flex!important;align-items:center;gap:5px;font-size:12.5px;letter-spacing:.12em;font-weight:500;box-shadow:0 2px 10px -2px rgba(0,0,0,.35)}
+.skinbtn::after{content:"風格"}
+.skinbtn svg{width:17px!important;height:17px!important;stroke:#111!important}
+html[data-skin=b] .skinbtn{background:linear-gradient(180deg,#D9BE93,#B8935A)!important;color:#1A130C!important}
+html[data-skin=b] .skinbtn svg{stroke:#1A130C!important}
+html:not([data-skin=b]) body:not(.home) .topbar .skinbtn,html:not([data-skin=b]) body.home.scrolled .topbar .skinbtn{box-shadow:0 0 0 1px #DDD9D3,0 2px 8px -4px rgba(0,0,0,.2)}
+html[data-skin=b] .topbar .skinbtn{box-shadow:none}
