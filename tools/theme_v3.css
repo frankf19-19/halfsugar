@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300&display=swap");
 /* ===== v3 黑白精品升級（預覽） ===== */
 :root{--r-lg:22px;--r-md:16px;--lux-sh:0 1px 2px rgba(0,0,0,.04),0 14px 34px -18px rgba(0,0,0,.28)}
 
@@ -75,3 +76,43 @@ html:not([data-theme=dark]) .authwrap .assure{border-radius:16px;background:#F6F
 html:not([data-theme=dark]) .authwrap .form input:not([type=checkbox]):not([type=radio]){background:#fff;border:1px solid #DDD9D3!important;border-radius:14px;padding:13px 16px}
 html:not([data-theme=dark]) .authwrap .form input:focus{border-color:#111!important;box-shadow:0 0 0 3px rgba(0,0,0,.06)}
 .authwrap .pwshow{right:10px!important;bottom:9px!important}
+
+
+/* ================= v3.4 精品細節 ================= */
+/* 英文與數字用精品襯線字 */
+.hero .en,.three .no,.howto .n,.pcard .name .muted,.pcard .name span:last-child,.dcard .dn span:last-child,.cta p{font-family:"Cormorant Garamond","Noto Serif TC",serif!important}
+.hero .en{font-size:15px!important;letter-spacing:.42em!important;font-weight:400}
+.three .no{font-size:16px!important;font-style:italic}
+.howto .n{font-family:"Noto Serif TC",serif!important}
+:is(#grid,.lgrid) .pcard .name>span:last-child,:is(#grid,.lgrid) .pcard .name .muted{font-size:19px!important;font-weight:300}
+
+/* 主視覺：照片緩慢推近＋膠片顆粒 */
+@keyframes kb{from{transform:scale(1.02)}to{transform:scale(1.12)}}
+.hero{overflow:hidden}
+.hero .pn{animation:kb 22s ease-out forwards;will-change:transform}
+.hero .pn:nth-child(2){animation-delay:.4s}.hero .pn:nth-child(3){animation-delay:.8s}
+.hero .over::before{content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;opacity:.5;mix-blend-mode:overlay;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 1 0 0 0 0 1 0 0 0 0 1 0 0 0 .12 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+/* 手機：三張照片輪播淡入淡出 */
+@media(max-width:899px){
+  .hero .pn{position:absolute;inset:0;display:block!important;opacity:0;animation:hf 21s infinite,kb2 21s infinite}
+  .hero .pn:nth-child(1){animation-delay:0s,0s;opacity:1}
+  .hero .pn:nth-child(2){animation-delay:7s,7s}
+  .hero .pn:nth-child(3){animation-delay:14s,14s}
+  @keyframes hf{0%{opacity:0}5%{opacity:1}33%{opacity:1}39%{opacity:0}100%{opacity:0}}
+  @keyframes kb2{0%{transform:scale(1.03)}39%{transform:scale(1.12)}100%{transform:scale(1.12)}}
+}
+/* 文字依序浮現 */
+@keyframes up{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.hero .over>*{animation:up .9s cubic-bezier(.2,.7,.2,1) both}
+.hero .over>*:nth-child(1){animation-delay:.15s}.hero .over>*:nth-child(2){animation-delay:.3s}.hero .over>*:nth-child(3){animation-delay:.45s}.hero .over>*:nth-child(4){animation-delay:.6s}.hero .over>*:nth-child(5){animation-delay:.75s}.hero .over>*:nth-child(6){animation-delay:.9s}.hero .over>*:nth-child(n+7){animation-delay:1.05s}
+@media(prefers-reduced-motion:reduce){.hero .pn,.hero .over>*{animation:none!important}.hero .pn:nth-child(1){opacity:1}}
+
+/* 誓言區：大引號 */
+.pledge blockquote{position:relative}
+.pledge blockquote::before{content:"“";display:block;font-family:"Cormorant Garamond",serif;font-size:96px;line-height:.6;color:rgba(255,255,255,.35);margin-bottom:18px}
+
+/* 區塊標題下的細線 */
+.three .hd h2::after,.howto h2::after,.hfaq h2::after,.demo .hd h2::after,.intro h2::after{content:"";display:block;width:36px;height:1px;background:currentColor;opacity:.45;margin:22px auto 0}
+
+/* 探索卡片：名字更精緻 */
+:is(#grid,.lgrid) .pcard .name{letter-spacing:.1em!important}
