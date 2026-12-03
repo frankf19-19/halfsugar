@@ -616,6 +616,9 @@ def page(p, hub_items=None, hub_ld=None):
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "微糖", "item": f"{SITE}/"},
             {"@type": "ListItem", "position": 2, "name": p['h1'].rstrip('？'), "item": url}]}]}
+    if p.get('terms'):   # 詞彙表頁：標成 DefinedTermSet，讓 AI 當正式定義引用
+        ld['@graph'].append({"@type": "DefinedTermSet", "@id": url + "#terms", "name": p['h1'].rstrip('？'), "inLanguage": "zh-TW",
+            "hasDefinedTerm": [{"@type": "DefinedTerm", "name": n, "description": d, "inDefinedTermSet": url + "#terms"} for n, d in p['terms']]})
     csp = ("default-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; "
            "img-src 'self' data:; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'")
     return f'''<!DOCTYPE html>
