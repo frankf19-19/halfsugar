@@ -4,6 +4,6 @@ import pathlib
 R = pathlib.Path(__file__).resolve().parent.parent
 s = (R/'index.html').read_text(encoding='utf-8')
 s = s.replace('<meta name="robots" content="index,follow">', '<meta name="robots" content="noindex,nofollow">', 1)
-s = s.replace('</head>', '<link rel="stylesheet" href="/preview/theme.css?v=1">\n</head>', 1)
+s = s.replace('</head>', '<link rel="stylesheet" href="/preview/theme.css?v=2">\n</head>', 1)
 (R/'preview'/'index.html').write_text(s, encoding='utf-8')
 print('ok')

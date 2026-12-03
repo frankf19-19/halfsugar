@@ -59,3 +59,15 @@ html:not([data-theme=dark]) .pledge{background:var(--ink)}
 .hfaq summary::after{color:var(--champ)!important}
 html:not([data-theme=dark]) .hfaq details{background:var(--card);border:1px solid #EDE3D8!important;border-radius:16px;margin-bottom:10px;padding:0 18px}
 html:not([data-theme=dark]) .hfaq details:last-of-type{border-bottom:1px solid #EDE3D8!important}
+/* 首頁主視覺 v2：文字落在象牙白區 */
+html:not([data-theme=dark]) .hero::after{background:linear-gradient(180deg,rgba(30,20,16,.4) 0,rgba(30,20,16,0) 20%,rgba(247,242,236,0) 32%,rgba(247,242,236,.86) 50%,var(--ivory) 60%)!important}
+.hero .over{padding-bottom:max(7vh,40px)!important}
+.hero .mark{font-size:clamp(54px,9vw,120px)!important}
+.hero .en{margin-top:10px!important;letter-spacing:.5em!important}
+.hero .tagline{margin:18px 0 14px!important;letter-spacing:.28em!important}
+html:not([data-theme=dark]) .hero .sub{color:#5B4C46!important;font-size:14px;line-height:2}
+.hero .sub{margin-bottom:26px}
+html:not([data-theme=dark]) .hero .forw{color:#7A5A54!important;text-decoration-color:#D5BFB5!important;font-size:13px}
+.hero .forw{display:block;margin-top:12px}
+html:not([data-theme=dark]) .hero .btn.light.primary{min-width:170px}
+@media(min-width:900px){html:not([data-theme=dark]) .hero::after{background:linear-gradient(180deg,rgba(30,20,16,.4) 0,rgba(30,20,16,0) 18%,rgba(247,242,236,0) 34%,rgba(247,242,236,.88) 56%,var(--ivory) 68%)!important}}
