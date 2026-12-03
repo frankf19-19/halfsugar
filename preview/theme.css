@@ -202,3 +202,95 @@ html[data-theme=dark] .empty .serif::before,html[data-theme=dark] .chempty .seri
 .prompts .pq{border-radius:18px!important;border:1px solid #ECE9E4!important;background:#FAFAF8!important;padding:16px 18px!important}
 html[data-theme=dark] .prompts .pq{border-color:#34302D!important;background:#1E1C1B!important}
 .prompts .pq .q{letter-spacing:.06em}
+
+/* ================= v4 版面重排 ================= */
+/* 1. 底部導覽：黑色浮動膠囊 */
+@media(max-width:719px){
+  .bnav{left:12px!important;right:12px!important;bottom:calc(10px + env(safe-area-inset-bottom))!important;padding:6px 6px!important;border-radius:28px!important;border:0!important;background:rgba(14,14,14,.9)!important;-webkit-backdrop-filter:blur(18px) saturate(1.4)!important;backdrop-filter:blur(18px) saturate(1.4)!important;box-shadow:0 18px 40px -16px rgba(0,0,0,.6),inset 0 0 0 1px rgba(255,255,255,.06)!important}
+  .bnav a{color:rgba(255,255,255,.55)!important;padding:6px 0 5px!important;gap:2px!important;font-size:10.5px!important;letter-spacing:.1em!important}
+  .bnav a .bi{display:grid;place-items:center;width:44px;height:30px;border-radius:16px;background:none!important;transition:background .2s}
+  .bnav a svg{stroke:currentColor!important;fill:none!important;width:21px!important;height:21px!important}
+  .bnav a.active{color:#fff!important;font-weight:500}
+  .bnav a.active .bi{background:rgba(255,255,255,.14)!important}
+  .bnav a.active svg{stroke:#fff!important;fill:none!important}
+  .bnav .badge{background:#fff!important;color:#111!important;top:2px!important}
+  #app,.wrap{padding-bottom:calc(110px + env(safe-area-inset-bottom))!important}
+  .hero .over{padding-bottom:calc(112px + env(safe-area-inset-bottom))!important}
+  .toast{bottom:calc(104px + env(safe-area-inset-bottom))!important}
+  html[data-theme=dark] .bnav{background:rgba(40,37,35,.92)!important}
+  /* 頂部更薄、霧面 */
+  html:not([data-theme=dark]) body:not(.home) .topbar{background:rgba(10,10,10,.88)!important;-webkit-backdrop-filter:blur(16px)!important;backdrop-filter:blur(16px)!important}
+}
+
+/* 2. 頁首：雜誌式大標 */
+.phd{border-bottom:0!important;padding-bottom:0!important;margin-bottom:18px!important}
+.phd h1{font-size:clamp(30px,8vw,44px)!important;letter-spacing:.14em!important;line-height:1.15!important}
+.phd h1::after{margin-top:14px!important}
+.phd p{font-size:12.5px!important;color:#8A847D!important;margin-top:12px!important}
+
+/* 3. 探索：篩選列橫向滑動、卡片雜誌排列 */
+@media(max-width:719px){
+  .filters{display:flex!important;flex-wrap:nowrap!important;overflow-x:auto;gap:8px!important;margin:0 -18px 12px!important;padding:2px 18px 6px!important;scrollbar-width:none}
+  .filters::-webkit-scrollbar{display:none}
+  .filters>*{flex:none!important;width:auto!important;min-width:0!important}
+  .filters select{height:42px;padding:0 34px 0 16px!important;border-radius:999px!important;font-size:13.5px!important}
+  .filters .fbtn{height:42px;padding:0 16px!important}
+  .sortbar{margin-bottom:16px!important}
+  #grid{gap:12px!important}
+  #grid .pcard:nth-child(7n+1){grid-column:1/-1}
+  #grid .pcard:nth-child(7n+1) .ph{aspect-ratio:4/5!important}
+  #grid .pcard:nth-child(7n+1) .name>span:first-child{font-size:26px!important}
+}
+:is(#grid,.lgrid) .pcard{box-shadow:0 2px 6px rgba(0,0,0,.05),0 18px 36px -22px rgba(0,0,0,.45)!important}
+:is(#grid,.lgrid) .pcard .name>span:first-child{letter-spacing:.08em}
+:is(#grid,.lgrid) .pcard .seen{border-radius:999px!important;font-size:10.5px!important}
+
+/* 4. 會員檔案：手機全螢幕、照片滿版 */
+@media(max-width:719px){
+  .modal:has(.pm){align-items:stretch!important;padding:0!important}
+  .modal .box:has(.pm){max-height:100dvh!important;height:100dvh;border-radius:0!important;padding:0 0 calc(30px + env(safe-area-inset-bottom))!important;max-width:none}
+  .modal .box:has(.pm)>.x{position:fixed;top:calc(12px + env(safe-area-inset-top));right:14px;z-index:5;width:40px;height:40px;border-radius:50%;background:rgba(255,255,255,.82)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 6px 16px -6px rgba(0,0,0,.4);font-size:20px;display:grid;place-items:center}
+  .pm .photo-big{aspect-ratio:4/5!important;border-radius:0!important}
+  .pm .thumbs{padding:10px 14px 0!important;margin:0!important;gap:8px}
+  .pm .thumbs .g{border-radius:12px!important;overflow:hidden}
+  .pm .pmR{padding:6px 22px 0}
+  .pm .phead h2{font-size:34px!important;letter-spacing:.12em!important;font-weight:300}
+  .pm .phead h2 span{font-family:"Cormorant Garamond",serif;font-size:26px!important;margin-left:10px}
+  .pm .psec{border-top:0!important;padding:18px 18px!important;margin:12px 0 0!important;background:#FAFAF8;border-radius:20px}
+  html[data-theme=dark] .pm .psec{background:#1E1C1B}
+  .pm .psec h4{letter-spacing:.24em!important;font-size:11.5px!important;color:#8A847D!important;margin-bottom:10px!important}
+  .pm .prompts .pq{background:#fff!important}
+  .pactions{margin:18px -22px 0!important;padding:12px 18px calc(14px + env(safe-area-inset-bottom))!important;border-top:0!important;box-shadow:0 -10px 30px -18px rgba(0,0,0,.35)}
+}
+.pm .photo-big{transition:opacity .25s}
+.ptags span{border-radius:999px!important}
+
+/* 5. 我的：置中封面式頭部 */
+@media(max-width:719px){
+  .mehd{flex-direction:column!important;text-align:center;gap:12px!important;padding:26px 18px 22px!important;margin:0 0 16px!important;border:0!important;border-radius:26px;background:linear-gradient(180deg,#F4F3F0,#fff);box-shadow:var(--lux-sh)}
+  html[data-theme=dark] .mehd{background:linear-gradient(180deg,#22201E,#1A1918)}
+  .mehd .meav .avatar{width:104px!important;height:104px!important;box-shadow:0 0 0 4px #fff,0 12px 30px -12px rgba(0,0,0,.5)}
+  .mehd h1{font-size:28px!important;padding-right:0!important}
+  .mehd .sub{justify-content:center}
+  .mehd .meout{top:14px!important;right:14px!important}
+}
+
+/* 6. 訊息列表：白色圓角清單 */
+.list.ibx{background:#fff;border-radius:22px;padding:0 16px;box-shadow:var(--lux-sh)}
+html[data-theme=dark] .list.ibx{background:#1E1C1B;box-shadow:none}
+.list .item{padding:16px 0!important}
+.list .item:last-child{border-bottom:0!important}
+.list .item .avatar{width:56px!important;height:56px!important}
+.list .item.unread .t{font-weight:500}
+
+/* 7. 聊天輸入列 */
+.chat form{gap:8px!important}
+.chat form :is(input,textarea){background:#F2F1EE!important;border:0!important;border-radius:22px!important;padding:12px 18px!important}
+.chat form .btn{min-width:64px}
+
+/* 8. 首頁：重點卡片手機改橫滑 */
+@media(max-width:719px){
+  .landing .three .pts{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin:0 -20px;padding:4px 20px 18px;scrollbar-width:none}
+  .landing .three .pts::-webkit-scrollbar{display:none}
+  .landing .three .pts>div{flex:0 0 78%;scroll-snap-align:center;min-height:230px}
+}
