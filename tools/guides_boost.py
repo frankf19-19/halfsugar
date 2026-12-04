@@ -266,7 +266,7 @@ def apply(pages):
             by[sl]['sections'] = list(by[sl]['sections']) + [(h, paras)]
             by[sl]['faq'] = list(by[sl]['faq']) + [fq]
     if 'sugar-baby-meaning' in by:
-        by['sugar-baby-meaning']['desc'] = '糖寶意思是什麼？糖寶就是 Sugar Baby，中文也叫甜心、SB，指在甜心交友裡被照顧的一方，男女都可以。一定和錢有關嗎？微糖整理糖寶的意思、由來與常見迷思。'
+        by['sugar-baby-meaning']['desc'] = '糖寶意思：糖寶就是 Sugar Baby，台灣也叫甜心、SB，指甜心交友裡被照顧的一方，男女都可以。不一定和錢有關，常見誤會一次說清楚。'
 
     # 2026-11-19 讓 Sugar Daddy 想加入：做一頁給成熟男性的入口頁（隱私、真人、不用猜），首頁加入口連結。
     for sl in ('sugar-daddy', 'sugar-daddy-guide', 'sugar-daddy-app', 'what-is-sugar-daddy', 'tangdie-meaning'):
@@ -674,8 +674,9 @@ def apply(pages):
 
     # 2026-11-29 Search Console：sd甜心、sd 意思、sd交友 都落在 sd-meaning（41 次曝光、第 7.6 名、0 點擊）。補內容、標題直接對上這些問法
     p = by['sd-meaning']
-    p['title'] = 'SD 是什麼意思？SD 甜心、SD 交友、S/D、SB 網路用語一次看懂｜微糖 1/3 Sugar'
-    p['desc'] = 'SD 是 Sugar Daddy 的縮寫，中文叫糖爹、甜心爹地。SD 甜心、SD 交友、S/D 是什麼意思？和 SB 有什麼關係？整理常見用語、真假 SD 的分辨方法與常見詐騙。'
+    # 2026-12-04 仍 0 點擊：標題、說明開頭直接給答案
+    p['title'] = 'SD 意思：SD 就是 Sugar Daddy（糖爹）SD 甜心、SD 交友、SB 一次看懂｜微糖'
+    p['desc'] = 'SD 意思：SD 是 Sugar Daddy 的縮寫，中文叫糖爹、甜心爹地；SB 是 Sugar Baby（糖寶、甜心）。SD 甜心、SD 交友是什麼、真假 SD 怎麼分辨，一次看懂。'
     _sec(p, 'SD 甜心是什麼意思', [
         '「SD 甜心」是網路上把兩個身分連在一起的說法：SD 指 Sugar Daddy，甜心指 Sugar Baby。',
         '有人用它指「想認識 SD 的甜心」，也有人用來泛指這一類的交友方式，也就是甜心交友（Sugar Dating）。'], at=1)
